@@ -6,7 +6,7 @@ A responsive, modern fintech web application inspired by PalmPay, built for **ed
 
 ## Live Demo
 
-- **GitHub Pages:** https://winnerudo7-max.github.io/palmpay-style-fintech-ui/
+- **GitHub Pages:** https://winnerudo7-max.github.io/paypulse-fintech-ui/
 
 ## Features
 
@@ -44,4 +44,4 @@ npm run preview
 
 1. Push this repository to GitHub with `main` as the default branch.
 2. In your GitHub repository, go to **Settings → Pages → Build and deployment** and set **Source** to **GitHub Actions**.
-3. Every push to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) to build `dist/` with `base: '/palmpay-style-fintech-ui/'` and deploy to GitHub Pages.
+3. Every push to `main` triggers [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) to build `dist/` with `base: '/paypulse-fintech-ui/'` and deploy to GitHub Pages.
