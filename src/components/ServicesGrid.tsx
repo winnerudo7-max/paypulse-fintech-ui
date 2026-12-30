@@ -61,7 +61,7 @@ const SERVICES = [
 
 export function ServicesGrid() {
   return (
-    <section id="personal" className="bg-white py-16 sm:py-24">
+    <section id="personal" className="bg-white py-16 transition-colors dark:bg-[#0B0F19] sm:py-24">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -70,13 +70,13 @@ export function ServicesGrid() {
           transition={{ duration: 0.4 }}
           className="mx-auto max-w-2xl text-center"
         >
-          <p className="text-xs font-bold uppercase tracking-widest text-[#6324F5]">
+          <p className="text-xs font-bold uppercase tracking-widest text-[#6324F5] dark:text-[#A78BFA]">
             Everyday Finance
           </p>
-          <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#111827] sm:text-4xl">
+          <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#111827] dark:text-white sm:text-4xl">
             Everything your money needs in one place
           </h2>
-          <p className="mt-3 text-base text-[#4B5563]">
+          <p className="mt-3 text-base text-[#4B5563] dark:text-gray-300">
             Designed for personal convenience and growing merchants alike—fast, transparent, and
             built around daily Nigerian payments.
           </p>
@@ -94,22 +94,22 @@ export function ServicesGrid() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.15 }}
                 transition={{ duration: 0.35, delay: index * 0.05 }}
-                className="group flex flex-col justify-between rounded-3xl border border-[#E9E4FF] bg-white p-7 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-[#6324F5]/35 hover:shadow-[0_18px_40px_-15px_rgba(99,36,245,0.16)]"
+                className="group flex flex-col justify-between rounded-3xl border border-[#E9E4FF] bg-white p-7 shadow-sm transition-all duration-200 hover:-translate-y-1 hover:border-[#6324F5]/35 hover:shadow-[0_18px_40px_-15px_rgba(99,36,245,0.16)] dark:border-gray-800 dark:bg-gray-900 dark:hover:border-[#A78BFA]/40"
               >
                 <div>
-                  <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F5F2FF] text-[#6324F5] transition-colors group-hover:bg-[#6324F5] group-hover:text-white">
+                  <div className="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-[#F5F2FF] text-[#6324F5] transition-colors group-hover:bg-[#6324F5] group-hover:text-white dark:bg-[#6324F5]/20 dark:text-[#C4B5FD]">
                     <Icon className="h-6 w-6" />
                   </div>
-                  <h3 className="mt-5 font-display text-xl font-bold text-[#111827]">
+                  <h3 className="mt-5 font-display text-xl font-bold text-[#111827] dark:text-white">
                     {service.title}
                   </h3>
-                  <p className="mt-2.5 text-sm leading-relaxed text-[#4B5563]">
+                  <p className="mt-2.5 text-sm leading-relaxed text-[#4B5563] dark:text-gray-300">
                     {service.description}
                   </p>
                 </div>
 
-                <div className="mt-6 pt-4 border-t border-gray-100">
-                  <span className="inline-flex items-center rounded-lg bg-[#F5F2FF] px-2.5 py-1 text-xs font-semibold text-[#6324F5]">
+                <div className="mt-6 border-t border-gray-100 pt-4 dark:border-gray-800">
+                  <span className="inline-flex items-center rounded-lg bg-[#F5F2FF] px-2.5 py-1 text-xs font-semibold text-[#6324F5] dark:bg-[#6324F5]/20 dark:text-[#C4B5FD]">
                     {service.highlight}
                   </span>
                 </div>

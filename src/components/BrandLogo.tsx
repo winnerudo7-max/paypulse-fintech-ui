@@ -46,7 +46,7 @@ export function BrandLogo({ inverted = false, showDemoBadge = true }: BrandLogoP
       <span className="flex items-center gap-2">
         <span
           className={`font-display text-xl font-extrabold tracking-tight ${
-            inverted ? 'text-white' : 'text-[#111827]'
+            inverted ? 'text-white' : 'text-[#111827] dark:text-white'
           }`}
         >
           PayPulse
@@ -56,7 +56,7 @@ export function BrandLogo({ inverted = false, showDemoBadge = true }: BrandLogoP
             className={`rounded-md px-1.5 py-0.5 text-[10px] font-semibold uppercase tracking-wider ${
               inverted
                 ? 'bg-white/15 text-white/90'
-                : 'bg-[#F5F2FF] text-[#6324F5] border border-[#6324F5]/15'
+                : 'bg-[#F5F2FF] text-[#6324F5] border border-[#6324F5]/15 dark:bg-[#6324F5]/20 dark:text-[#C4B5FD] dark:border-[#7B3FF2]/30'
             }`}
           >
             Demo

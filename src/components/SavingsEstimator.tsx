@@ -38,7 +38,10 @@ export function SavingsEstimator() {
   const monthPercent = ((months - 1) / (12 - 1)) * 100
 
   return (
-    <section id="savings" className="bg-[#F5F2FF]/70 py-16 sm:py-24">
+    <section
+      id="savings"
+      className="bg-[#F5F2FF]/70 py-16 transition-colors dark:bg-[#0F1524] sm:py-24"
+    >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 16 }}
@@ -47,13 +50,13 @@ export function SavingsEstimator() {
           transition={{ duration: 0.4 }}
           className="mx-auto max-w-2xl text-center"
         >
-          <p className="text-xs font-bold uppercase tracking-widest text-[#6324F5]">
+          <p className="text-xs font-bold uppercase tracking-widest text-[#6324F5] dark:text-[#A78BFA]">
             Interactive Savings & Cashback Estimator
           </p>
-          <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#111827] sm:text-4xl">
+          <h2 className="mt-2 font-display text-3xl font-extrabold tracking-tight text-[#111827] dark:text-white sm:text-4xl">
             Watch your Naira grow effortlessly
           </h2>
-          <p className="mt-3 text-base text-[#4B5563]">
+          <p className="mt-3 text-base text-[#4B5563] dark:text-gray-300">
             Slide to preview illustrative interest and welcome cashback on your savings goal.
           </p>
         </motion.div>
@@ -63,13 +66,13 @@ export function SavingsEstimator() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.45 }}
-          className="mt-12 grid gap-8 rounded-3xl border border-[#E2DAFF] bg-white p-6 shadow-[0_20px_50px_-20px_rgba(99,36,245,0.16)] sm:p-10 lg:grid-cols-12"
+          className="mt-12 grid gap-8 rounded-3xl border border-[#E2DAFF] bg-white p-6 shadow-[0_20px_50px_-20px_rgba(99,36,245,0.16)] dark:border-gray-800 dark:bg-gray-900 sm:p-10 lg:grid-cols-12"
         >
           {/* Controls */}
           <div className="space-y-8 lg:col-span-7">
             {/* Plan Selector */}
             <div>
-              <span className="text-xs font-bold uppercase tracking-wider text-[#4B5563]">
+              <span className="text-xs font-bold uppercase tracking-wider text-[#4B5563] dark:text-gray-400">
                 Choose Savings Mode
               </span>
               <div className="mt-3 grid grid-cols-2 gap-3">
@@ -83,21 +86,21 @@ export function SavingsEstimator() {
                       onClick={() => setPlan(key)}
                       className={`cursor-pointer rounded-2xl border p-4 text-left transition-all ${
                         active
-                          ? 'border-[#6324F5] bg-[#F5F2FF] shadow-sm'
-                          : 'border-gray-200 bg-white hover:border-[#6324F5]/40'
+                          ? 'border-[#6324F5] bg-[#F5F2FF] shadow-sm dark:border-[#A78BFA] dark:bg-[#6324F5]/20'
+                          : 'border-gray-200 bg-white hover:border-[#6324F5]/40 dark:border-gray-700 dark:bg-gray-800/60 dark:hover:border-[#A78BFA]/40'
                       }`}
                     >
-                      <p className="font-display text-sm font-bold text-[#111827]">
+                      <p className="font-display text-sm font-bold text-[#111827] dark:text-white">
                         {PLAN_RATES[key].label}
                       </p>
-                      <p className="mt-1 text-xs text-[#4B5563]">
+                      <p className="mt-1 text-xs text-[#4B5563] dark:text-gray-300">
                         {(PLAN_RATES[key].annualRate * 100).toFixed(0)}% p.a. illustrative
                       </p>
                     </button>
                   )
                 })}
               </div>
-              <p className="mt-2.5 text-xs text-[#4B5563]">{desc}</p>
+              <p className="mt-2.5 text-xs text-[#4B5563] dark:text-gray-400">{desc}</p>
             </div>
 
             {/* Deposit Amount Slider */}
@@ -105,11 +108,11 @@ export function SavingsEstimator() {
               <div className="flex items-center justify-between">
                 <label
                   htmlFor="savings-amount-slider"
-                  className="text-sm font-semibold text-[#111827]"
+                  className="text-sm font-semibold text-[#111827] dark:text-white"
                 >
                   Deposit Amount
                 </label>
-                <span className="rounded-xl bg-[#F5F2FF] px-3 py-1 font-display text-lg font-extrabold text-[#6324F5] tabular-nums">
+                <span className="rounded-xl bg-[#F5F2FF] px-3 py-1 font-display text-lg font-extrabold text-[#6324F5] tabular-nums dark:bg-[#6324F5]/20 dark:text-[#C4B5FD]">
                   ₦{formatNairaWhole(amount)}
                 </span>
               </div>
@@ -126,7 +129,7 @@ export function SavingsEstimator() {
                 }}
                 className="paypulse-slider mt-4 w-full"
               />
-              <div className="mt-2 flex justify-between text-xs font-medium text-[#4B5563] tabular-nums">
+              <div className="mt-2 flex justify-between text-xs font-medium text-[#4B5563] tabular-nums dark:text-gray-400">
                 <span>₦10,000</span>
                 <span>₦2,500,000</span>
                 <span>₦5,000,000</span>
@@ -138,11 +141,11 @@ export function SavingsEstimator() {
               <div className="flex items-center justify-between">
                 <label
                   htmlFor="savings-duration-slider"
-                  className="text-sm font-semibold text-[#111827]"
+                  className="text-sm font-semibold text-[#111827] dark:text-white"
                 >
                   Duration
                 </label>
-                <span className="rounded-xl bg-[#F5F2FF] px-3 py-1 font-display text-lg font-extrabold text-[#6324F5] tabular-nums">
+                <span className="rounded-xl bg-[#F5F2FF] px-3 py-1 font-display text-lg font-extrabold text-[#6324F5] tabular-nums dark:bg-[#6324F5]/20 dark:text-[#C4B5FD]">
                   {months} {months === 1 ? 'month' : 'months'}
                 </span>
               </div>
@@ -159,7 +162,7 @@ export function SavingsEstimator() {
                 }}
                 className="paypulse-slider mt-4 w-full"
               />
-              <div className="mt-2 flex justify-between text-xs font-medium text-[#4B5563] tabular-nums">
+              <div className="mt-2 flex justify-between text-xs font-medium text-[#4B5563] tabular-nums dark:text-gray-400">
                 <span>1 month</span>
                 <span>6 months</span>
                 <span>12 months</span>
