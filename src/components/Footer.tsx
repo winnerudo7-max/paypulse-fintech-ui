@@ -150,7 +150,7 @@ export function Footer() {
               Unofficial demo/portfolio project. Not affiliated with PalmPay.
             </p>
             <p className="text-xs text-[#4B5563] dark:text-gray-400">
-              © {CURRENT_YEAR} PayPulse UI Demo. All mock figures are for educational
+              © {CURRENT_YEAR} PalmPay UI Demo. All mock figures are for educational
               demonstration only.
             </p>
           </div>

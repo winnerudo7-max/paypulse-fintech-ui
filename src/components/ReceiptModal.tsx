@@ -47,7 +47,7 @@ export function ReceiptModal({ receipt, onClose }: ReceiptModalProps) {
     if (!receipt) return
     const lines = [
       '========================================',
-      '        PAYPULSE DEMO RECEIPT',
+      '        PALMPAY DEMO RECEIPT',
       '  Unofficial Demo - Not Real Money',
       '========================================',
       `Status:           ${receipt.status}`,

@@ -6,7 +6,7 @@ const FAQS = [
   {
     question: 'Is this an official PalmPay website?',
     answer:
-      'No. PayPulse is an unofficial educational and portfolio UI demonstration inspired by modern Nigerian mobile-wallet experiences. It does not process real payments, collect credentials, or represent PalmPay.',
+      'No. This is an unofficial educational and portfolio UI demonstration inspired by PalmPay. It does not process real payments, collect credentials, or represent the official PalmPay service.',
   },
   {
     question: 'How do instant transfers, bank verification, and receipts work in the demo?',

@@ -48,7 +48,7 @@ export function GetAppModal({ open, onClose }: GetAppModalProps) {
               id="get-app-modal-title"
               className="mt-4 font-display text-2xl font-extrabold text-[#111827] dark:text-white"
             >
-              PayPulse Mobile Demo
+              PalmPay Mobile Demo
             </h3>
             <p className="mt-2 text-sm leading-relaxed text-[#4B5563] dark:text-gray-300">
               This is an interactive web portfolio demonstration. You can test the live wallet
