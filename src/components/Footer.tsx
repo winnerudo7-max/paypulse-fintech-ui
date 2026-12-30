@@ -2,6 +2,8 @@ import { CheckCircle2, Globe, Mail, Send, Share2 } from 'lucide-react'
 import { type FormEvent, useState } from 'react'
 import { BrandLogo } from './BrandLogo'
 
+const CURRENT_YEAR = new Date().getFullYear()
+
 export function Footer() {
   const [email, setEmail] = useState('')
   const [subscribed, setSubscribed] = useState(false)
@@ -142,7 +144,7 @@ export function Footer() {
               Unofficial demo/portfolio project. Not affiliated with PalmPay.
             </p>
             <p className="text-xs text-[#4B5563]">
-              © {new Date().getFullYear()} PayPulse UI Demo. All mock figures are for educational
+              © {CURRENT_YEAR} PayPulse UI Demo. All mock figures are for educational
               demonstration only.
             </p>
           </div>
