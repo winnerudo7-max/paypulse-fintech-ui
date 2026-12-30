@@ -6,7 +6,7 @@ A responsive, modern fintech web application inspired by PalmPay, built for **ed
 
 ## Live Demo
 
-- **GitHub Pages:** `https://<your-github-username>.github.io/palmpay-style-fintech-ui/`
+- **GitHub Pages:** https://winnerudo7-max.github.io/palmpay-style-fintech-ui/
 
 ## Features
 
