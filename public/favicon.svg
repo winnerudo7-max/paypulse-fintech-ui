@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="64" height="64" rx="18" fill="url(#paypulse-grad)" />
+  <path
+    d="M21 44V20H34.5C40.299 20 45 24.701 45 30.5C45 36.299 40.299 41 34.5 41H27.5V44H21ZM27.5 34.8H34.2C36.6853 34.8 38.7 32.7853 38.7 30.3C38.7 27.8147 36.6853 25.8 34.2 25.8H27.5V34.8Z"
+    fill="white"
+  />
+  <circle cx="44" cy="44" r="5" fill="#DDD6FE" />
+  <defs>
+    <linearGradient id="paypulse-grad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6324F5" />
+      <stop offset="1" stop-color="#7B3FF2" />
+    </linearGradient>
+  </defs>
+</svg>
